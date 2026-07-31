@@ -1,151 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zain Store</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css">
+<title>Zain Store</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Tahoma;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+}
+
+header{
+    padding:40px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#000,#222);
+}
+
+.logo{
+    font-size:45px;
+    color:#d4af37;
+    font-weight:bold;
+}
+
+header p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+
+.products{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:40px 20px;
+}
+
+
+.card{
+    background:#181818;
+    width:300px;
+    border-radius:20px;
+    overflow:hidden;
+    padding-bottom:20px;
+    transition:.3s;
+    box-shadow:0 0 20px #000;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+
+.card h2{
+    padding:15px;
+}
+
+
+.card p{
+    padding:0 15px;
+    color:#ccc;
+}
+
+
+.price{
+    color:#d4af37 !important;
+    font-size:24px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 45px;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:20px;
+}
+
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    padding:15px;
+    border-radius:50%;
+    font-size:25px;
+    color:white;
+    text-decoration:none;
+}
+
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#777;
+}
+
+</style>
+
 </head>
 
 <body>
 
-<header>
-    <div class="logo">
-        <h2>Zain Store</h2>
-    </div>
 
-    <nav>
-        <a href="#">Home</a>
-        <a href="#products">Watches</a>
-        <a href="#features">Features</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<header>
+
+<div class="logo">
+Zain Store
+</div>
+
+<p>
+أفضل المنتجات بأفضل الأسعار
+</p>
+
 </header>
 
-<section class="hero">
 
-<div class="overlay">
 
-<h1>Luxury Watches</h1>
+<section class="products">
 
-<p>Premium Watches | Cash On Delivery</p>
 
-<a href="#products" class="btn">
-Shop Now
-</a>
-
+<div class="card">
+<img src="https://via.placeholder.com/400">
+<h2>منتج رقم 1</h2>
+<p>وصف مختصر للمنتج</p>
+<p class="price">500 جنيه</p>
 </div>
+
+
+<div class="card">
+<img src="https://via.placeholder.com/400">
+<h2>منتج رقم 2</h2>
+<p>وصف مختصر للمنتج</p>
+<p class="price">700 جنيه</p>
+</div>
+
+
+<div class="card">
+<img src="https://via.placeholder.com/400">
+<h2>منتج رقم 3</h2>
+<p>وصف مختصر للمنتج</p>
+<p class="price">900 جنيه</p>
+</div>
+
 
 </section>
 
-<section id="products">
 
-<h2>Best Sellers</h2>
 
-<div class="cards">
+<center>
+<a class="btn" href="https://wa.me/201055348436?text=السلام%20عليكم%20عايز%20اطلب">
+اطلب الآن
+</a>
+</center>
 
-<div class="card">
 
-<img src="images/watch1.jpg">
-
-<h3>Luxury Watch</h3>
-
-<p>999 EGP</p>
-
-<a href="https://wa.me/201055348436" target="_blank">
-<button>Order Now</button>
+<a class="whatsapp" href="https://wa.me/201055348436">
+☏
 </a>
 
-</div>
 
-<div class="card">
 
-<img src="images/watch2.jpg">
-
-<h3>Classic Watch</h3>
-
-<p>1099 EGP</p>
-
-<a href="https://wa.me/201055348436" target="_blank">
-<button>Order Now</button>
-</a>
-
-</div>
-
-<div class="card">
-
-<img src="images/watch3.jpg">
-
-<h3>Elegant Watch</h3>
-
-<p>1199 EGP</p>
-
-<a href="https://wa.me/201055348436" target="_blank">
-<button>Order Now</button>
-</a>
-
-</div>
-
-<div class="card">
-
-<img src="images/watch4.jpg">
-
-<h3>Gold Edition</h3>
-
-<p>1299 EGP</p>
-
-<a href="https://wa.me/201055348436" target="_blank">
-<button>Order Now</button>
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="features">
-
-<h2>Why Choose Us?</h2>
-
-<div class="feature-box">
-
-<div>
-🚚
-<h3>Fast Shipping</h3>
-</div>
-
-<div>
-💵
-<h3>Cash On Delivery</h3>
-</div>
-
-<div>
-⭐
-<h3>High Quality</h3>
-</div>
-
-<div>
-🔒
-<h3>Secure Shopping</h3>
-</div>
-
-</div>
-
-</section>
-
-<footer id="contact">
-
-<h2>Zain Store</h2>
-
-<p>WhatsApp : 01055348436</p>
-
-<p>© 2026 All Rights Reserved</p>
-
+<footer>
+© 2026 Zain Store
 </footer>
+
 
 </body>
 </html>
