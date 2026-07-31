@@ -1,0 +1,1 @@
+<!doctype html><html><body><h2>Admin</h2><input id=n placeholder='Name'><input id=p placeholder='Price'><button onclick='add()'>Add</button><script>let d=JSON.parse(localStorage.products||'[]');function add(){d.push({name:n.value,price:p.value});localStorage.products=JSON.stringify(d);alert('Saved');}</script></body></html>
